@@ -47,3 +47,7 @@ start().catch((err) => {
   console.error('Failed to start server:', err.message);
   process.exit(1);
 });
+
+app.get("/", (req, res) => {
+  res.send("GigConnect API Running");
+});
